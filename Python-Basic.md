@@ -1,3 +1,7 @@
+### PyPI Ranking
+
+[查看有名的模組和作者](http://pypi-ranking.info/alltime)
+
 ### exit用法
 
 exit(0)：無錯誤退出
